@@ -1,0 +1,22 @@
+{
+  "about": "Figures copied from table 2 of the official December 2026 STEO workbook (https://www.eia.gov/outlooks/steo/xls/STEO_m.xlsx), written in the documented shape of the EIA API v2. Not a recording of the API.",
+  "facets": [
+    { "id": "BREPUUS", "name": "Brent Spot Average" },
+    { "id": "WTIPUUS", "name": "West Texas Intermediate Spot Average" }
+  ],
+  "unit": "dollars per barrel",
+  "monthly": {
+    "BREPUUS": {
+      "2026-05": "107.14",
+      "2026-06": "85.4",
+      "2026-07": "83.76",
+      "2026-08": "91.08",
+      "2026-09": "114.16",
+      "2026-10": "123.93",
+      "2026-11": "95.66",
+      "2026-12": "95",
+      "2027-01": "93"
+    },
+    "WTIPUUS": { "2026-06": "84.81", "2026-09": "97.31" }
+  }
+}

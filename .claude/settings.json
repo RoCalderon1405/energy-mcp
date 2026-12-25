@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "deny": ["Read(./.env)", "Read(./.env.local)", "Edit(./.env)", "Edit(./.env.local)"],
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git -C *)",
+      "Bash(git -c *)",
+      "Bash(npm publish *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git push *)",
+      "PowerShell(git -C *)",
+      "PowerShell(git -c *)",
+      "PowerShell(npm publish *)"
+    ]
+  }
+}
